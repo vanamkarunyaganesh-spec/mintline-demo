@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103f35">
+  <title>Mintline | Banking simulator</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="ledger.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><img src="mark.svg" width="37" alt="">Mintline</div>
+    <nav aria-label="Main">
+      <button data-do="overview"><i data-icon="grid"></i>Overview</button>
+      <button data-do="accounts"><i data-icon="users"></i>Accounts</button>
+      <button data-do="transactions"><i data-icon="list"></i>Transactions</button>
+    </nav>
+    <div class="lower">
+      <button data-do="help"><i data-icon="help"></i>Demo guide</button>
+      <button data-do="exit"><i data-icon="exit"></i>Save &amp; exit</button>
+      <div class="note"><strong><i data-icon="flask"></i>Simulation mode</strong>
+        Use fictional details only. Data stays in this browser.</div>
+    </div>
+  </aside>
+  <main id="screen"></main>
+  <dialog aria-labelledby="title"><form autocomplete="off" id="form"></form></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Enable JavaScript to use this banking simulator.</noscript>
+</body>
+</html>
